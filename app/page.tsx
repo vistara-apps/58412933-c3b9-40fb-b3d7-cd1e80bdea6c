@@ -11,7 +11,7 @@ export default function Home() {
               Narrative Alchemy
             </h1>
             <p className="text-text-secondary text-sm">
-              Forge Your NFT Character's Legend, One Story at a Time
+              Forge Your NFT Character&apos;s Legend, One Story at a Time
             </p>
           </div>
           
