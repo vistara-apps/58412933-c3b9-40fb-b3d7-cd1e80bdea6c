@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Narrative Alchemy",
+    "subtitle": "Built with Zara",
+    "description": "Narrative Alchemy is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://58412933c3b940fbb3d7cd1e80bdea6c-ypmi.vercel.app",
+    "splashImageUrl": "https://58412933c3b940fbb3d7cd1e80bdea6c-ypmi.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://58412933c3b940fbb3d7cd1e80bdea6c-ypmi.vercel.app/image.png",
+    "tagline": "Narrative Alchemy",
+    "screenshotUrls": [
+      "https://58412933c3b940fbb3d7cd1e80bdea6c-ypmi.vercel.app/screenshot.png",
+      "https://58412933c3b940fbb3d7cd1e80bdea6c-ypmi.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://58412933c3b940fbb3d7cd1e80bdea6c-ypmi.vercel.app/api/webhook"
+  }
+}
